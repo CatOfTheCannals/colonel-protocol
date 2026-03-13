@@ -1,0 +1,13 @@
+# User's personalized vault (created during setup)
+colonel-vault/
+
+# Obsidian workspace files (user-specific)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude Code session files
+.claude/
